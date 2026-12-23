@@ -1,0 +1,53 @@
+{
+  "text": "",
+  "columns": [
+    {
+      "title": "Pages",
+      "links": [
+        {
+          "text": "Bouquet",
+          "href": "/bouquet",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Builder",
+          "href": "/builder",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Checkout",
+          "href": "/checkout",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Delivery",
+          "href": "/delivery",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Home",
+          "href": "/",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Policy",
+          "href": "/policy",
+          "target": null,
+          "rel": null,
+          "title": null
+        }
+      ]
+    }
+  ],
+  "copyright": "© Papri & Co."
+}

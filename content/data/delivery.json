@@ -1,0 +1,252 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Same-day delivery inside Dhaka for orders before 4:00 pm",
+  "text2": "Papri & Co.",
+  "link2": {
+    "text": "Bouquets",
+    "href": "/#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Build your own",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Occasions",
+    "href": "/#occasions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Delivery",
+    "href": "/delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Care",
+    "href": "/delivery#care",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "0",
+  "link7": {
+    "text": "Build a bouquet",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "Delivery and care",
+  "text5": "Do you deliver to my area?",
+  "text6": "Times each day: 10:00–14:00, 14:00–18:00 and 18:00–21:00. Riders call before they arrive.",
+  "text7": "Make them last",
+  "text8": "a week",
+  "text9": "Fresh water",
+  "text10": "Change it every day. Cloudy water shortens the life of every stem.",
+  "text11": "Trim",
+  "text12": "Cut two centimetres off at an angle when they arrive and every two days.",
+  "text13": "Cool spot",
+  "text14": "Keep them away from the stove, the TV and the fridge top.",
+  "text15": "No direct sun",
+  "text16": "Bright shade is enough. Sun opens the buds too fast.",
+  "text17": "Tidy up",
+  "text18": "Pull off wilted petals and any leaf below the water line.",
+  "text19": "Offices, weddings and holud",
+  "text20": "Tell us the date, the place and the number of tables. We reply with ideas and a price.",
+  "link8": {
+    "text": "Ask on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text21": "Seen a bouquet you love?",
+  "link9": {
+    "text": "Send us the photo",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text22": "A small flower studio in Dhanmondi. We cut in the morning, tie by hand and deliver the same day.",
+  "text23": "Shop",
+  "link10": {
+    "text": "Birthday",
+    "href": "/?occ=birthday#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Anniversary",
+    "href": "/?occ=anniversary#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Love",
+    "href": "/?occ=love#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Sympathy",
+    "href": "/?occ=sympathy#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "New baby",
+    "href": "/?occ=newborn#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text24": "Build",
+  "link15": {
+    "text": "Build your own",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Gifts to add",
+    "href": "/#gifts",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Events",
+    "href": "/delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text25": "Help",
+  "link18": {
+    "text": "Delivery areas",
+    "href": "/delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Flower care",
+    "href": "/delivery#care",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Substitutions",
+    "href": "/policy#swap",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text26": "Contact",
+  "link24": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text27": "Cash",
+  "text28": "bKash",
+  "text29": "Nagad",
+  "text30": "Bank",
+  "text31": "Papri & Co.",
+  "link25": {
+    "text": "Bouquets",
+    "href": "/#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Build your own",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Occasions",
+    "href": "/#occasions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Delivery",
+    "href": "/delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Care",
+    "href": "/delivery#care",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Build a bouquet",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text32": "Your bag",
+  "text33": "Need it today? Message us"
+}

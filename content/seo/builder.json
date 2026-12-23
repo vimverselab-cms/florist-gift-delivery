@@ -1,0 +1,31 @@
+{
+  "title": "Build your own bouquet — Papri & Co.",
+  "description": "Choose a wrap, add stems and a ribbon, and watch the bouquet and its price change as you build.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/23331187/pexels-photo-23331187.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Build your own bouquet — Papri & Co.",
+    "description": "Choose a wrap, add stems and a ribbon, and watch the bouquet and its price change as you build.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Build your own bouquet — Papri & Co.",
+    "description": "Choose a wrap, add stems and a ribbon, and watch the bouquet and its price change as you build."
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FBF7F2\">"
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Same-day delivery inside Dhaka for orders before 4:00 pm",
+  "text2": "Papri & Co.",
+  "link2": {
+    "text": "Bouquets",
+    "href": "/#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Build your own",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Occasions",
+    "href": "/#occasions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Delivery",
+    "href": "/delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Care",
+    "href": "/delivery#care",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "0",
+  "link7": {
+    "text": "Build a bouquet",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "Cut this morning.",
+  "text5": "Wrapped by hand.",
+  "text6": "Bouquets, boxed roses and small gifts, delivered in Dhaka the same day. We send you a photo before they leave the shop.",
+  "link8": {
+    "text": "See bouquets",
+    "href": "#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Build your own",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "https://images.pexels.com/photos/23331187/pexels-photo-23331187.jpeg?auto=compress&cs=tinysrgb&w=1000&h=1325&fit=crop",
+    "alt": "Peach garden roses wrapped in kraft paper",
+    "title": null,
+    "width": 1000,
+    "height": 1325,
+    "loading": "eager"
+  },
+  "text7": "Blush Rosé",
+  "text8": "from",
+  "text9": "Order before 4 pm",
+  "text10": "for today",
+  "text11": "Hand-tied every day",
+  "text12": "Fresh from Shahbagh market",
+  "text13": "A photo before it leaves",
+  "text14": "Free card message",
+  "text15": "Replaced if it wilts early",
+  "text16": "Hand-tied every day",
+  "text17": "Fresh from Shahbagh market",
+  "text18": "A photo before it leaves",
+  "text19": "Free card message",
+  "text20": "Replaced if it wilts early",
+  "text21": "What are the flowers",
+  "text22": "for?",
+  "text23": "Ready to send",
+  "text24": "Three sizes each. Classic for a desk, Grand for a table, Luxe for an entrance.",
+  "text25": "Search",
+  "text26": "Flower",
+  "text27": "Any flower",
+  "text28": "Colour",
+  "text29": "Any colour",
+  "text30": "Price",
+  "text31": "Any price",
+  "text32": "Under ৳2,000",
+  "text33": "৳2,000 to ৳3,000",
+  "text34": "Over ৳3,000",
+  "text35": "Sort by",
+  "text36": "Popular",
+  "text37": "Lowest price",
+  "text38": "Highest price",
+  "text39": "Newest",
+  "text40": "Clear filters",
+  "text41": "Nothing blooms here",
+  "text42": "No bouquet matches those choices. Clear them, or build your own.",
+  "text43": "Clear filters",
+  "link10": {
+    "text": "Build your own",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text44": "Show all bouquets",
+  "text45": "Build one",
+  "text46": "stem by stem",
+  "text47": "1",
+  "text48": "Choose the wrap",
+  "text49": "Kraft, blush, noir or sage, with a ribbon to match.",
+  "text50": "2",
+  "text51": "Pick your stems",
+  "text52": "Twelve flowers, from rajanigandha to sunflowers. The drawing changes as you add.",
+  "text53": "3",
+  "text54": "Write the note",
+  "text55": "We copy it onto a card by hand.",
+  "link11": {
+    "text": "Start building",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text56": "This one is",
+  "text57": "Something to go with them",
+  "text58": "Add any of these on the bouquet page.",
+  "text59": "Where we deliver",
+  "link12": {
+    "text": "Check your area",
+    "href": "/delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image2": {
+    "src": "https://images.pexels.com/photos/5414034/pexels-photo-5414034.jpeg?auto=compress&cs=tinysrgb&w=900&h=1080&fit=crop",
+    "alt": "Florist in an apron tying a bouquet at a workbench",
+    "title": null,
+    "width": 900,
+    "height": 1080,
+    "loading": "lazy"
+  },
+  "text60": "From bucket to doorbell",
+  "text61": "Choose or build",
+  "text62": "Pick a size, add a gift and write your note.",
+  "text63": "Tell us who and when",
+  "text64": "Add the address, the day and a time.",
+  "text65": "Confirm on WhatsApp",
+  "text66": "We check the flowers and the slot, then you pay.",
+  "text67": "See it before they do",
+  "text68": "We send a photo, then the rider sets off.",
+  "text69": "Ammu called me crying, the good kind. She thought I had flown home.",
+  "text70": "Tanzila, ordering from Toronto. Blush Rosé",
+  "text71": "The photo before delivery is a small thing that makes you trust them.",
+  "text72": "Rezwan, Banani. Lal Golap",
+  "text73": "I built a bouquet with only rajanigandha and eucalyptus. The whole room smelled like a wedding.",
+  "text74": "Mim, Uttara. Custom bouquet",
+  "text75": "One lily arrived bruised. They sent a new stem the same evening.",
+  "text76": "Farhan, Dhanmondi. Quiet Lily",
+  "text77": "Ordered at 3:40, delivered at 6. For an anniversary I nearly forgot.",
+  "text78": "Shuvo, Mirpur. Velvet Hatbox",
+  "image3": {
+    "src": "https://images.pexels.com/photos/5414018/pexels-photo-5414018.jpeg?auto=compress&cs=tinysrgb&w=320&h=320&fit=crop",
+    "alt": "Hands arranging white stock flowers",
+    "title": null,
+    "width": 320,
+    "height": 320,
+    "loading": "lazy"
+  },
+  "image4": {
+    "src": "https://images.pexels.com/photos/40498848/pexels-photo-40498848.jpeg?auto=compress&cs=tinysrgb&w=320&h=320&fit=crop",
+    "alt": "Purple and white mixed bouquet",
+    "title": null,
+    "width": 320,
+    "height": 320,
+    "loading": "lazy"
+  },
+  "image5": {
+    "src": "https://images.pexels.com/photos/5894088/pexels-photo-5894088.jpeg?auto=compress&cs=tinysrgb&w=320&h=320&fit=crop",
+    "alt": "Florist holding a pink bouquet",
+    "title": null,
+    "width": 320,
+    "height": 320,
+    "loading": "lazy"
+  },
+  "image6": {
+    "src": "https://images.pexels.com/photos/1562262/pexels-photo-1562262.jpeg?auto=compress&cs=tinysrgb&w=320&h=320&fit=crop",
+    "alt": "Sunflowers on a blue background",
+    "title": null,
+    "width": 320,
+    "height": 320,
+    "loading": "lazy"
+  },
+  "image7": {
+    "src": "https://images.pexels.com/photos/5414011/pexels-photo-5414011.jpeg?auto=compress&cs=tinysrgb&w=320&h=320&fit=crop",
+    "alt": "Florist with a jug of white flowers",
+    "title": null,
+    "width": 320,
+    "height": 320,
+    "loading": "lazy"
+  },
+  "image8": {
+    "src": "https://images.pexels.com/photos/34317564/pexels-photo-34317564.jpeg?auto=compress&cs=tinysrgb&w=320&h=320&fit=crop",
+    "alt": "Dried flowers beside a letter",
+    "title": null,
+    "width": 320,
+    "height": 320,
+    "loading": "lazy"
+  },
+  "text79": "Before you",
+  "text80": "order",
+  "text81": "Can you deliver today?",
+  "text82": "Yes, inside Dhaka, when you order before the cut-off shown at the top of the page.",
+  "text83": "Will it look like the photo?",
+  "text84": "Close to it. Flowers change with the season. If we have to swap a stem, we use one of equal value and tell you first.",
+  "text85": "Can you keep the price secret?",
+  "text86": "Yes. Tick the box at checkout and we leave the price off everything the recipient sees.",
+  "text87": "What if nobody is home?",
+  "text88": "The rider calls the recipient, then you. We try once more the same day if the time allows.",
+  "text89": "What if the flowers wilt early?",
+  "text90": "Send a photo within 24 hours of delivery and we replace them.",
+  "text91": "Seen a bouquet you love?",
+  "link13": {
+    "text": "Send us the photo",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text92": "A small flower studio in Dhanmondi. We cut in the morning, tie by hand and deliver the same day.",
+  "text93": "Shop",
+  "link14": {
+    "text": "Birthday",
+    "href": "/?occ=birthday#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Anniversary",
+    "href": "/?occ=anniversary#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Love",
+    "href": "/?occ=love#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Sympathy",
+    "href": "/?occ=sympathy#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "New baby",
+    "href": "/?occ=newborn#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text94": "Build",
+  "link19": {
+    "text": "Build your own",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Gifts to add",
+    "href": "/#gifts",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Events",
+    "href": "/delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text95": "Help",
+  "link22": {
+    "text": "Delivery areas",
+    "href": "/delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Flower care",
+    "href": "/delivery#care",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Substitutions",
+    "href": "/policy#swap",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text96": "Contact",
+  "link28": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text97": "Cash",
+  "text98": "bKash",
+  "text99": "Nagad",
+  "text100": "Bank",
+  "text101": "Papri & Co.",
+  "link29": {
+    "text": "Bouquets",
+    "href": "/#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Build your own",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Occasions",
+    "href": "/#occasions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Delivery",
+    "href": "/delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Care",
+    "href": "/delivery#care",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Build a bouquet",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text102": "Your bag",
+  "text103": "Need it today? Message us"
+}

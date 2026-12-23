@@ -1,0 +1,255 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Same-day delivery inside Dhaka for orders before 4:00 pm",
+  "text2": "Papri & Co.",
+  "link2": {
+    "text": "Bouquets",
+    "href": "/#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Build your own",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Occasions",
+    "href": "/#occasions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Delivery",
+    "href": "/delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Care",
+    "href": "/delivery#care",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "0",
+  "link7": {
+    "text": "Build a bouquet",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "Policies",
+  "text5": "Short rules for something that does not last long.",
+  "text6": "Privacy",
+  "text7": "Terms",
+  "text8": "Refund and replacement",
+  "text9": "Delivery",
+  "text10": "Cancellation",
+  "text11": "Substitution",
+  "text12": "Privacy",
+  "text13": "We need the recipient's name, phone and address to deliver. The website does not send them to a server. They go into a WhatsApp message that you choose to send.",
+  "text14": "If you tick the box at checkout, names and addresses are saved in this browser only. You can delete each person on the checkout page.",
+  "text15": "Terms",
+  "text16": "An order is confirmed when we reply on WhatsApp. Prices include the wrap and a handwritten card. Delivery is extra and shown at checkout.",
+  "text17": "We can turn down a gift note that is abusive or threatening.",
+  "text18": "Refund and replacement",
+  "text19": "Flowers are perishable, so tell us within 24 hours of delivery and send a photo. If the flowers were damaged or wilted early, we replace them or refund the bouquet.",
+  "text20": "We cannot replace flowers damaged by heat, lack of water or a wrong address.",
+  "text21": "Delivery",
+  "text22": "Same-day delivery is available inside Dhaka for orders before the cut-off. Outside Dhaka goes by courier and takes 24 to 48 hours.",
+  "text23": "If nobody answers, the rider calls you. A second trip on the same day can cost an extra delivery fee.",
+  "text24": "Cancellation",
+  "text25": "More than 12 hours before the delivery time: full refund.",
+  "text26": "Less than 12 hours: half, because the flowers are already cut.",
+  "text27": "After the bouquet has left: no refund.",
+  "text28": "Substitution",
+  "text29": "Flowers follow the season. If a stem is not good enough that morning, we use another in the same colour and of equal or higher value.",
+  "text30": "We ask you first when the main flower has to change.",
+  "text31": "Seen a bouquet you love?",
+  "link8": {
+    "text": "Send us the photo",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text32": "A small flower studio in Dhanmondi. We cut in the morning, tie by hand and deliver the same day.",
+  "text33": "Shop",
+  "link9": {
+    "text": "Birthday",
+    "href": "/?occ=birthday#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Anniversary",
+    "href": "/?occ=anniversary#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Love",
+    "href": "/?occ=love#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Sympathy",
+    "href": "/?occ=sympathy#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "New baby",
+    "href": "/?occ=newborn#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text34": "Build",
+  "link14": {
+    "text": "Build your own",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Gifts to add",
+    "href": "/#gifts",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Events",
+    "href": "/delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text35": "Help",
+  "link17": {
+    "text": "Delivery areas",
+    "href": "/delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Flower care",
+    "href": "/delivery#care",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Substitutions",
+    "href": "/policy#swap",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text36": "Contact",
+  "link23": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text37": "Cash",
+  "text38": "bKash",
+  "text39": "Nagad",
+  "text40": "Bank",
+  "text41": "Papri & Co.",
+  "link24": {
+    "text": "Bouquets",
+    "href": "/#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Build your own",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Occasions",
+    "href": "/#occasions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Delivery",
+    "href": "/delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Care",
+    "href": "/delivery#care",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Build a bouquet",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text42": "Your bag",
+  "text43": "Need it today? Message us"
+}

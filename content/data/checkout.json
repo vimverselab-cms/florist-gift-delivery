@@ -1,0 +1,290 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Same-day delivery inside Dhaka for orders before 4:00 pm",
+  "text2": "Papri & Co.",
+  "link2": {
+    "text": "Bouquets",
+    "href": "/#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Build your own",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Occasions",
+    "href": "/#occasions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Delivery",
+    "href": "/delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Care",
+    "href": "/delivery#care",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "0",
+  "link7": {
+    "text": "Build a bouquet",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "Who is it for?",
+  "text5": "Nothing is charged on this website. We confirm the flowers and the time on WhatsApp first.",
+  "text6": "Your bag is empty",
+  "text7": "Choose a bouquet first, then tell us where to take it.",
+  "link8": {
+    "text": "See bouquets",
+    "href": "/#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Build your own",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text8": "Recipient",
+  "text9": "Send to someone you know",
+  "text10": "Recipient's name",
+  "text11": "Recipient's mobile",
+  "text12": "Area",
+  "text13": "Choose an area",
+  "text14": "Landmark (optional)",
+  "text15": "Full address",
+  "text16": "Day and time",
+  "text17": "Delivery day",
+  "text18": "Occasion (optional)",
+  "text19": "Not saying",
+  "text20": "From you",
+  "text21": "Your name",
+  "text22": "Your mobile",
+  "text23": "Email (optional)",
+  "text24": "Do not show the price to the recipient.",
+  "text25": "Payment",
+  "text26": "Cash on delivery",
+  "text27": "bKash",
+  "text28": "Nagad",
+  "text29": "Bank",
+  "text30": "Transaction ID (if you already paid)",
+  "text31": "Never type a PIN, password or card number here.",
+  "text32": "Save these names and addresses in this browser.",
+  "text33": "Send order on WhatsApp",
+  "text34": "Read about",
+  "link10": {
+    "text": "refunds and replacements",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text35": "and",
+  "link11": {
+    "text": "delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text36": "Your bag",
+  "text37": "Send order",
+  "text38": "Seen a bouquet you love?",
+  "link12": {
+    "text": "Send us the photo",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text39": "A small flower studio in Dhanmondi. We cut in the morning, tie by hand and deliver the same day.",
+  "text40": "Shop",
+  "link13": {
+    "text": "Birthday",
+    "href": "/?occ=birthday#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Anniversary",
+    "href": "/?occ=anniversary#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Love",
+    "href": "/?occ=love#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Sympathy",
+    "href": "/?occ=sympathy#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "New baby",
+    "href": "/?occ=newborn#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text41": "Build",
+  "link18": {
+    "text": "Build your own",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Gifts to add",
+    "href": "/#gifts",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Events",
+    "href": "/delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text42": "Help",
+  "link21": {
+    "text": "Delivery areas",
+    "href": "/delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Flower care",
+    "href": "/delivery#care",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Substitutions",
+    "href": "/policy#swap",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text43": "Contact",
+  "link27": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text44": "Cash",
+  "text45": "bKash",
+  "text46": "Nagad",
+  "text47": "Bank",
+  "text48": "Papri & Co.",
+  "link28": {
+    "text": "Bouquets",
+    "href": "/#bouquets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Build your own",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Occasions",
+    "href": "/#occasions",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Delivery",
+    "href": "/delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Care",
+    "href": "/delivery#care",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Build a bouquet",
+    "href": "/builder",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text49": "Your bag",
+  "text50": "Need it today? Message us"
+}

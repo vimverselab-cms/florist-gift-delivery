@@ -1,0 +1,10 @@
+{
+  "siteName": "Papri & Co.",
+  "titleTemplate": "%s · Papri & Co.",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Papri & Co.",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}
